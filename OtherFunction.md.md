@@ -3,7 +3,6 @@
 첫 번째 검색 함수에서는 입력되어 있는 MBTI들 중, '학부(department)' 키워드를 입력받아 해당하는 학부 사람들의 MBTI만 모아볼 수 있도록 기능하는 함수이다.
 
 ![image](https://github.com/codms0201jjap/miniproject/assets/130718248/9e0e2122-78d3-40a0-b535-29a86597cee4)
-![image](https://github.com/codms0201jjap/miniproject/assets/130718248/0d093bdd-0af1-45c9-8956-0b625f89040c)
 
 ---
 2. searchMbti2() : '이름(name)'<br/>
