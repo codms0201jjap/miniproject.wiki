@@ -1,1 +1,1 @@
-Welcome to the miniproject wiki!
+#😎MBTI 성격 유형 검사 결과 분석🤔
