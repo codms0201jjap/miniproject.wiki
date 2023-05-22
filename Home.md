@@ -2,7 +2,7 @@
 mbti 성격 유형 검사를 통한 연령대별, 성별, 학부별 결과를 알아볼 수 있는 나만의 특별한 기록장! 🥳
 
 ## 목차
-0. 홈
+0. [홈](https://github.com/codms0201jjap/miniproject.wiki.git)
 1. 프로젝트 설명
 2. CRUD, save, load 함수 설명
 3. 추가적인 함수 설명
