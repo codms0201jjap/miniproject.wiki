@@ -3,7 +3,7 @@ mbti 성격 유형 검사를 통한 연령대별, 성별, 학부별 결과를 �
 
 ## 목차
 0. [홈](https://github.com/codms0201jjap/miniproject/wiki)
-1. 프로젝트 설명
+1. [프로젝트 설명](https://github.com/codms0201jjap/miniproject/wiki/서비스-md.#mbti-결과-분석-및-통계-서비스)
 2. CRUD, save, load 함수 설명
 3. 추가적인 함수 설명
 4. 팀원 소개 및 맡은 역할
