@@ -1,3 +1,6 @@
+##### 3. image
+![image](https://user-images.githubusercontent.com/130718248/236693824-79802c1b-ab8a-484a-8104-a6b8548f6315.png)
+
 # MBTI 성격 유형 검사 결과 분석
 mbti 성격 유형 검사를 통한 연령대별, 성별, 학부별 결과를 알아볼 수 있는 나만의 특별한 기록장! 🥳
 
