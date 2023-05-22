@@ -32,4 +32,5 @@ txt파일에 저장되어 있는 정보를 프로그램 종료 후 다시 실행
 
 7. Menu<br/>
 프로그램을 시작했을 때 원하는 어떤 서비스가 있는지 이용자가 보고, 선택할 수 있는 함수이다.<br/>
-<img width="527" alt="스크린샷 2023-05-22 오후 2 01 23" src="https://github.com/codms0201jjap/miniproject/assets/103431850/172cd4bc-30a4-4b68-83f6-76a0da2050f6">
+<img width="565" alt="스크린샷 2023-05-22 오후 4 31 52" src="https://github.com/codms0201jjap/miniproject/assets/103431850/eb5acebb-17be-4c52-b7a1-ae1ecd9a66e5">
+
