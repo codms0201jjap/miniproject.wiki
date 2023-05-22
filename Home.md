@@ -1,4 +1,3 @@
-##### 3. image
 ![image](https://user-images.githubusercontent.com/130718248/236693824-79802c1b-ab8a-484a-8104-a6b8548f6315.png)
 
 # MBTI 성격 유형 검사 결과 분석
