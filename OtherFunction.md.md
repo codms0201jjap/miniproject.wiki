@@ -36,4 +36,5 @@ MBTI를 입력하면, 해당 MBTI에 대한 간략한 정보를 알 수 있는 �
 8. graphDepartment()<br/>
 학부명을 원래 학부명 그대로 입력하면, 전체 정보 중 해당 학부생들의 MBTI 분포도를 볼 수 있는 함수이다. 이 또한 별찍기로 표현했다.<br/>
 <img width="478" alt="스크린샷 2023-05-22 오후 4 42 38" src="https://github.com/codms0201jjap/miniproject/assets/103431850/e344e0ff-803c-4e67-b0a5-5bc5d4276e34">
-<img width="566" alt="스크린샷 2023-05-22 오후 4 54 48" src="https://github.com/codms0201jjap/miniproject/assets/103431850/85a2981c-b5fd-4baf-97c2-432c45826595">
+<img width="578" alt="스크린샷 2023-05-22 오후 4 50 20" src="https://github.com/codms0201jjap/miniproject/assets/103431850/07c2bec0-6e6c-4d11-886a-bc28e736810d">
+
