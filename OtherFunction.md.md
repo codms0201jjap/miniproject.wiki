@@ -21,13 +21,19 @@
 ---
 5. printMbtiInfo()<br/>
 MBTI를 입력하면, 해당 MBTI에 대한 간략한 정보를 알 수 있는 함수이다. 보통 많은 서비스에서 MBTI를 대문자로 제공하는 경우가 많아서 대문자로 입력받게끔 구현했다.<br/>
+<img width="570" alt="스크린샷 2023-05-22 오후 4 55 25" src="https://github.com/codms0201jjap/miniproject/assets/103431850/47acdfd3-6a86-4ed5-8ecb-ff6cbb6e4c73">
 ---
 6. findBest()<br/>
 입력 받은 전체 정보들에서 MBTI가 높은 순서 별로 순위가 매겨져서 출력되는 함수이다.<br/>
-
+<img width="478" alt="스크린샷 2023-05-22 오후 4 42 38" src="https://github.com/codms0201jjap/miniproject/assets/103431850/64d0817c-1703-401d-9d84-e1f37bd958c8">
+<img width="577" alt="스크린샷 2023-05-22 오후 4 46 06" src="https://github.com/codms0201jjap/miniproject/assets/103431850/28c4975e-476a-4365-89a0-25d52c9997b3">
 ---
 7. graphSex()<br/>
 여 / 남 중 하나를 입력하면, 전체 정보 중 입력 받은 성별의 각각 16개의 MBTI 분포도를 볼 수 있는 함수이다. 그 분포도는 간략하게 별찍기로 표현했다.<br/>
+<img width="478" alt="스크린샷 2023-05-22 오후 4 42 38" src="https://github.com/codms0201jjap/miniproject/assets/103431850/bc0c4391-f1a5-4836-b7bd-acc28e7792de">
+<img width="578" alt="스크린샷 2023-05-22 오후 4 50 20" src="https://github.com/codms0201jjap/miniproject/assets/103431850/3b187445-f31e-4e63-ba29-c0d674bc453e">
 ---
 8. graphDepartment()<br/>
 학부명을 원래 학부명 그대로 입력하면, 전체 정보 중 해당 학부생들의 MBTI 분포도를 볼 수 있는 함수이다. 이 또한 별찍기로 표현했다.<br/>
+<img width="478" alt="스크린샷 2023-05-22 오후 4 42 38" src="https://github.com/codms0201jjap/miniproject/assets/103431850/e344e0ff-803c-4e67-b0a5-5bc5d4276e34">
+<img width="566" alt="스크린샷 2023-05-22 오후 4 54 48" src="https://github.com/codms0201jjap/miniproject/assets/103431850/3fac90fa-31cc-405f-a30e-b7b6d5628273">
